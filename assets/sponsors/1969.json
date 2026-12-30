@@ -1,0 +1,361 @@
+{
+ "panels": [
+  {
+   "name": "Atlavia",
+   "uv": [
+    0.002441,
+    0.004682,
+    0.330566,
+    0.161985
+   ],
+   "fill": [
+    0.008789,
+    0.014045
+   ]
+  },
+  {
+   "name": "Frizzola",
+   "uv": [
+    0.335449,
+    0.004682,
+    0.663574,
+    0.161985
+   ],
+   "fill": [
+    0.401855,
+    0.014045
+   ]
+  },
+  {
+   "name": "Funkwer",
+   "uv": [
+    0.668457,
+    0.004682,
+    0.996582,
+    0.161985
+   ],
+   "fill": [
+    0.898926,
+    0.016854
+   ]
+  },
+  {
+   "name": "Gripwell",
+   "uv": [
+    0.002441,
+    0.171348,
+    0.330566,
+    0.328652
+   ],
+   "fill": [
+    0.007324,
+    0.180712
+   ]
+  },
+  {
+   "name": "Iberflux",
+   "uv": [
+    0.335449,
+    0.171348,
+    0.663574,
+    0.328652
+   ],
+   "fill": [
+    0.571777,
+    0.180712
+   ]
+  },
+  {
+   "name": "Kappale",
+   "uv": [
+    0.668457,
+    0.171348,
+    0.996582,
+    0.328652
+   ],
+   "fill": [
+    0.682129,
+    0.180712
+   ]
+  },
+  {
+   "name": "Kobaru",
+   "uv": [
+    0.002441,
+    0.338015,
+    0.330566,
+    0.495318
+   ],
+   "fill": [
+    0.007324,
+    0.347378
+   ]
+  },
+  {
+   "name": "Lubrion",
+   "uv": [
+    0.335449,
+    0.338015,
+    0.663574,
+    0.495318
+   ],
+   "fill": [
+    0.340332,
+    0.347378
+   ]
+  },
+  {
+   "name": "Lumifex",
+   "uv": [
+    0.668457,
+    0.338015,
+    0.996582,
+    0.495318
+   ],
+   "fill": [
+    0.67334,
+    0.361423
+   ]
+  },
+  {
+   "name": "Montelux",
+   "uv": [
+    0.002441,
+    0.504682,
+    0.330566,
+    0.661985
+   ],
+   "fill": [
+    0.007324,
+    0.514045
+   ]
+  },
+  {
+   "name": "Petravia",
+   "uv": [
+    0.335449,
+    0.504682,
+    0.663574,
+    0.661985
+   ],
+   "fill": [
+    0.340332,
+    0.514045
+   ]
+  },
+  {
+   "name": "Rodanta",
+   "uv": [
+    0.668457,
+    0.504682,
+    0.996582,
+    0.661985
+   ],
+   "fill": [
+    0.67334,
+    0.514045
+   ]
+  },
+  {
+   "name": "Solamara",
+   "uv": [
+    0.002441,
+    0.671348,
+    0.330566,
+    0.828652
+   ],
+   "fill": [
+    0.007324,
+    0.680712
+   ]
+  },
+  {
+   "name": "Syntrol",
+   "uv": [
+    0.335449,
+    0.671348,
+    0.663574,
+    0.828652
+   ],
+   "fill": [
+    0.340332,
+    0.680712
+   ]
+  },
+  {
+   "name": "Tempron",
+   "uv": [
+    0.668457,
+    0.671348,
+    0.996582,
+    0.828652
+   ],
+   "fill": [
+    0.674805,
+    0.680712
+   ]
+  },
+  {
+   "name": "Valdore",
+   "uv": [
+    0.002441,
+    0.838015,
+    0.330566,
+    0.995318
+   ],
+   "fill": [
+    0.007324,
+    0.847378
+   ]
+  },
+  {
+   "name": "Vettori",
+   "uv": [
+    0.335449,
+    0.838015,
+    0.663574,
+    0.995318
+   ],
+   "fill": [
+    0.340332,
+    0.847378
+   ]
+  },
+  {
+   "name": "Voltera",
+   "uv": [
+    0.668457,
+    0.838015,
+    0.996582,
+    0.995318
+   ],
+   "fill": [
+    0.813965,
+    0.914794
+   ]
+  }
+ ],
+ "races": {
+  "kyalami": {
+   "run": 1,
+   "zones": {
+    "meta": "Syntrol",
+    "frenada": "Gripwell",
+    "tribuna": "Kobaru",
+    "boxes": "Tempron",
+    "aceleracion": "Montelux"
+   },
+   "venue": "Kyalami"
+  },
+  "montjuic": {
+   "run": 1,
+   "zones": {
+    "meta": "Iberflux",
+    "frenada": "Rodanta",
+    "tribuna": "Solamara",
+    "boxes": "Atlavia",
+    "aceleracion": "Frizzola"
+   },
+   "venue": "Montjuïc"
+  },
+  "monaco": {
+   "run": 1,
+   "zones": {
+    "meta": "Valdore",
+    "frenada": "Vettori",
+    "tribuna": "Solamara",
+    "boxes": "Tempron",
+    "aceleracion": "Petravia"
+   },
+   "venue": "Montecarlo"
+  },
+  "zandvoort": {
+   "run": 1,
+   "zones": {
+    "meta": "Montelux",
+    "frenada": "Gripwell",
+    "tribuna": "Frizzola",
+    "boxes": "Lubrion",
+    "aceleracion": "Lumifex"
+   },
+   "venue": "Zandvoort"
+  },
+  "charade": {
+   "run": 1,
+   "zones": {
+    "meta": "Voltera",
+    "frenada": "Rodanta",
+    "tribuna": "Kappale",
+    "boxes": "Tempron",
+    "aceleracion": "Kobaru"
+   },
+   "venue": "Charade"
+  },
+  "silverstone": {
+   "run": 1,
+   "zones": {
+    "meta": "Gripwell",
+    "frenada": "Funkwer",
+    "tribuna": "Atlavia",
+    "boxes": "Lubrion",
+    "aceleracion": "Vettori"
+   },
+   "venue": "Silverstone"
+  },
+  "nord": {
+   "run": 1,
+   "zones": {
+    "meta": "Funkwer",
+    "frenada": "Gripwell",
+    "tribuna": "Lumifex",
+    "boxes": "Valdore",
+    "aceleracion": "Montelux"
+   },
+   "venue": "Nürburgring · Nordschleife"
+  },
+  "monza": {
+   "run": 1,
+   "zones": {
+    "meta": "Petravia",
+    "frenada": "Rodanta",
+    "tribuna": "Vettori",
+    "boxes": "Kappale",
+    "aceleracion": "Frizzola"
+   },
+   "venue": "Monza"
+  },
+  "mosport": {
+   "run": 1,
+   "zones": {
+    "meta": "Syntrol",
+    "frenada": "Gripwell",
+    "tribuna": "Kobaru",
+    "boxes": "Montelux",
+    "aceleracion": "Tempron"
+   },
+   "venue": "Mosport Park"
+  },
+  "watkins": {
+   "run": 1,
+   "zones": {
+    "meta": "Syntrol",
+    "frenada": "Funkwer",
+    "tribuna": "Atlavia",
+    "boxes": "Gripwell",
+    "aceleracion": "Kobaru"
+   },
+   "venue": "Watkins Glen"
+  },
+  "mexico": {
+   "run": 1,
+   "zones": {
+    "meta": "Iberflux",
+    "frenada": "Rodanta",
+    "tribuna": "Solamara",
+    "boxes": "Tempron",
+    "aceleracion": "Frizzola"
+   },
+   "venue": "Magdalena Mixhuca"
+  }
+ }
+}

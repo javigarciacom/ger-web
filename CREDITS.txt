@@ -5,7 +5,7 @@ Procedencia de cada monoplaza en editions/goldeneraracing/cars, en los archivos 
 Trazados adaptados de f1-circuits-svg, ROY Jules (vendor/CLASSIC-LICENSE).
 Georreferenciación de Tomislav Bacinger y relieve de Mapzen / Tilezen (vendor/TERRAIN-LICENSE).
 Barlow y Barlow Condensed (licencias en vendor).
-La presentación de la parrilla y la clasificación final usan música original generada con Sound.
+La apertura, la presentación de la parrilla y la clasificación final usan música original generada con Sound.
 El sonido opcional de Indianapolis 500 procede de la grabación de dririthlan
 https://www.youtube.com/watch?v=Ef5osR5Zbdc&t=32s
 Las licencias de las bibliotecas no cubren la grabación, los carteles ni las

@@ -1,0 +1,298 @@
+{
+ "panels": [
+  {
+   "name": "Atlavia",
+   "uv": [
+    0.002441,
+    0.005618,
+    0.330566,
+    0.194382
+   ],
+   "fill": [
+    0.008789,
+    0.016854
+   ]
+  },
+  {
+   "name": "Frizzola",
+   "uv": [
+    0.335449,
+    0.005618,
+    0.663574,
+    0.194382
+   ],
+   "fill": [
+    0.511719,
+    0.016854
+   ]
+  },
+  {
+   "name": "Funkwer",
+   "uv": [
+    0.668457,
+    0.005618,
+    0.996582,
+    0.194382
+   ],
+   "fill": [
+    0.898926,
+    0.020225
+   ]
+  },
+  {
+   "name": "Gripwell",
+   "uv": [
+    0.002441,
+    0.205618,
+    0.330566,
+    0.394382
+   ],
+   "fill": [
+    0.007324,
+    0.216854
+   ]
+  },
+  {
+   "name": "Iberflux",
+   "uv": [
+    0.335449,
+    0.205618,
+    0.663574,
+    0.394382
+   ],
+   "fill": [
+    0.571777,
+    0.216854
+   ]
+  },
+  {
+   "name": "Kappale",
+   "uv": [
+    0.668457,
+    0.205618,
+    0.996582,
+    0.394382
+   ],
+   "fill": [
+    0.682129,
+    0.216854
+   ]
+  },
+  {
+   "name": "Kobaru",
+   "uv": [
+    0.002441,
+    0.405618,
+    0.330566,
+    0.594382
+   ],
+   "fill": [
+    0.007324,
+    0.416854
+   ]
+  },
+  {
+   "name": "Lubrion",
+   "uv": [
+    0.335449,
+    0.405618,
+    0.663574,
+    0.594382
+   ],
+   "fill": [
+    0.340332,
+    0.416854
+   ]
+  },
+  {
+   "name": "Lumifex",
+   "uv": [
+    0.668457,
+    0.405618,
+    0.996582,
+    0.594382
+   ],
+   "fill": [
+    0.67334,
+    0.433708
+   ]
+  },
+  {
+   "name": "Petravia",
+   "uv": [
+    0.002441,
+    0.605618,
+    0.330566,
+    0.794382
+   ],
+   "fill": [
+    0.007324,
+    0.616854
+   ]
+  },
+  {
+   "name": "Rodanta",
+   "uv": [
+    0.335449,
+    0.605618,
+    0.663574,
+    0.794382
+   ],
+   "fill": [
+    0.340332,
+    0.616854
+   ]
+  },
+  {
+   "name": "Tempron",
+   "uv": [
+    0.668457,
+    0.605618,
+    0.996582,
+    0.794382
+   ],
+   "fill": [
+    0.674805,
+    0.616854
+   ]
+  },
+  {
+   "name": "Valdore",
+   "uv": [
+    0.002441,
+    0.805618,
+    0.330566,
+    0.994382
+   ],
+   "fill": [
+    0.007324,
+    0.816854
+   ]
+  },
+  {
+   "name": "Voltera",
+   "uv": [
+    0.335449,
+    0.805618,
+    0.663574,
+    0.994382
+   ],
+   "fill": [
+    0.480957,
+    0.897753
+   ]
+  }
+ ],
+ "races": {
+  "kyalami": {
+   "run": 1,
+   "zones": {
+    "meta": "Gripwell",
+    "frenada": "Lubrion",
+    "tribuna": "Kobaru",
+    "boxes": "Tempron"
+   },
+   "venue": "Kyalami"
+  },
+  "monaco": {
+   "run": 1,
+   "zones": {
+    "meta": "Valdore",
+    "frenada": "Rodanta",
+    "tribuna": "Atlavia",
+    "boxes": "Petravia"
+   },
+   "venue": "Montecarlo"
+  },
+  "zandvoort": {
+   "run": 1,
+   "zones": {
+    "meta": "Gripwell",
+    "frenada": "Funkwer",
+    "tribuna": "Frizzola",
+    "boxes": "Lumifex"
+   },
+   "venue": "Zandvoort"
+  },
+  "spa": {
+   "run": 1,
+   "zones": {
+    "meta": "Voltera",
+    "frenada": "Gripwell",
+    "tribuna": "Lubrion",
+    "boxes": "Kobaru"
+   },
+   "venue": "Spa-Francorchamps"
+  },
+  "bugatti": {
+   "run": 1,
+   "zones": {
+    "meta": "Voltera",
+    "frenada": "Rodanta",
+    "tribuna": "Kappale",
+    "boxes": "Tempron"
+   },
+   "venue": "Le Mans · Bugatti"
+  },
+  "silverstone": {
+   "run": 1,
+   "zones": {
+    "meta": "Lubrion",
+    "frenada": "Gripwell",
+    "tribuna": "Atlavia",
+    "boxes": "Kobaru"
+   },
+   "venue": "Silverstone"
+  },
+  "nord": {
+   "run": 1,
+   "zones": {
+    "meta": "Funkwer",
+    "frenada": "Gripwell",
+    "tribuna": "Lumifex",
+    "boxes": "Valdore"
+   },
+   "venue": "Nürburgring · Nordschleife"
+  },
+  "mosport": {
+   "run": 1,
+   "zones": {
+    "meta": "Gripwell",
+    "frenada": "Lubrion",
+    "tribuna": "Kobaru",
+    "boxes": "Tempron"
+   },
+   "venue": "Mosport Park"
+  },
+  "monza": {
+   "run": 1,
+   "zones": {
+    "meta": "Petravia",
+    "frenada": "Rodanta",
+    "tribuna": "Kappale",
+    "boxes": "Frizzola"
+   },
+   "venue": "Monza"
+  },
+  "watkins": {
+   "run": 1,
+   "zones": {
+    "meta": "Lubrion",
+    "frenada": "Funkwer",
+    "tribuna": "Atlavia",
+    "boxes": "Gripwell"
+   },
+   "venue": "Watkins Glen"
+  },
+  "mexico": {
+   "run": 1,
+   "zones": {
+    "meta": "Iberflux",
+    "frenada": "Rodanta",
+    "tribuna": "Frizzola",
+    "boxes": "Tempron"
+   },
+   "venue": "Magdalena Mixhuca"
+  }
+ }
+}

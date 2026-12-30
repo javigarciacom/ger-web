@@ -1,0 +1,646 @@
+{
+ "panels": [
+  {
+   "name": "Alpenring",
+   "uv": [
+    0.002441,
+    0.002554,
+    0.330566,
+    0.088355
+   ],
+   "fill": [
+    0.007324,
+    0.007661
+   ]
+  },
+  {
+   "name": "Arelle",
+   "uv": [
+    0.335449,
+    0.002554,
+    0.663574,
+    0.088355
+   ],
+   "fill": [
+    0.340332,
+    0.007661
+   ]
+  },
+  {
+   "name": "Atlavia",
+   "uv": [
+    0.668457,
+    0.002554,
+    0.996582,
+    0.088355
+   ],
+   "fill": [
+    0.67334,
+    0.007661
+   ]
+  },
+  {
+   "name": "BancaOrvini",
+   "uv": [
+    0.002441,
+    0.093463,
+    0.330566,
+    0.179265
+   ],
+   "fill": [
+    0.020508,
+    0.09857
+   ]
+  },
+  {
+   "name": "Bitronel",
+   "uv": [
+    0.335449,
+    0.093463,
+    0.663574,
+    0.179265
+   ],
+   "fill": [
+    0.340332,
+    0.09857
+   ]
+  },
+  {
+   "name": "Brakson",
+   "uv": [
+    0.668457,
+    0.093463,
+    0.996582,
+    0.179265
+   ],
+   "fill": [
+    0.67334,
+    0.09857
+   ]
+  },
+  {
+   "name": "Brintek",
+   "uv": [
+    0.002441,
+    0.184372,
+    0.330566,
+    0.270174
+   ],
+   "fill": [
+    0.196289,
+    0.252298
+   ]
+  },
+  {
+   "name": "Cajavia",
+   "uv": [
+    0.335449,
+    0.184372,
+    0.663574,
+    0.270174
+   ],
+   "fill": [
+    0.343262,
+    0.189479
+   ]
+  },
+  {
+   "name": "Celvia",
+   "uv": [
+    0.668457,
+    0.184372,
+    0.996582,
+    0.270174
+   ],
+   "fill": [
+    0.701172,
+    0.189479
+   ]
+  },
+  {
+   "name": "Frizzola",
+   "uv": [
+    0.002441,
+    0.275281,
+    0.330566,
+    0.361083
+   ],
+   "fill": [
+    0.027832,
+    0.280388
+   ]
+  },
+  {
+   "name": "Gripwell",
+   "uv": [
+    0.335449,
+    0.275281,
+    0.663574,
+    0.361083
+   ],
+   "fill": [
+    0.340332,
+    0.280388
+   ]
+  },
+  {
+   "name": "Iberflux",
+   "uv": [
+    0.668457,
+    0.275281,
+    0.996582,
+    0.361083
+   ],
+   "fill": [
+    0.904785,
+    0.280388
+   ]
+  },
+  {
+   "name": "Kivaro",
+   "uv": [
+    0.002441,
+    0.36619,
+    0.330566,
+    0.451992
+   ],
+   "fill": [
+    0.159668,
+    0.371297
+   ]
+  },
+  {
+   "name": "Kobaru",
+   "uv": [
+    0.335449,
+    0.36619,
+    0.663574,
+    0.451992
+   ],
+   "fill": [
+    0.340332,
+    0.371297
+   ]
+  },
+  {
+   "name": "Meridex",
+   "uv": [
+    0.668457,
+    0.36619,
+    0.996582,
+    0.451992
+   ],
+   "fill": [
+    0.67334,
+    0.371297
+   ]
+  },
+  {
+   "name": "Mizora",
+   "uv": [
+    0.002441,
+    0.457099,
+    0.330566,
+    0.542901
+   ],
+   "fill": [
+    0.007324,
+    0.462206
+   ]
+  },
+  {
+   "name": "Montelux",
+   "uv": [
+    0.335449,
+    0.457099,
+    0.663574,
+    0.542901
+   ],
+   "fill": [
+    0.35791,
+    0.462206
+   ]
+  },
+  {
+   "name": "Nuvessa",
+   "uv": [
+    0.668457,
+    0.457099,
+    0.996582,
+    0.542901
+   ],
+   "fill": [
+    0.67334,
+    0.462206
+   ]
+  },
+  {
+   "name": "Petravia",
+   "uv": [
+    0.002441,
+    0.548008,
+    0.330566,
+    0.63381
+   ],
+   "fill": [
+    0.007324,
+    0.553115
+   ]
+  },
+  {
+   "name": "Riptex",
+   "uv": [
+    0.335449,
+    0.548008,
+    0.663574,
+    0.63381
+   ],
+   "fill": [
+    0.340332,
+    0.553115
+   ]
+  },
+  {
+   "name": "Rodanta",
+   "uv": [
+    0.668457,
+    0.548008,
+    0.996582,
+    0.63381
+   ],
+   "fill": [
+    0.699707,
+    0.553115
+   ]
+  },
+  {
+   "name": "Satelvo",
+   "uv": [
+    0.002441,
+    0.638917,
+    0.330566,
+    0.724719
+   ],
+   "fill": [
+    0.1875,
+    0.644025
+   ]
+  },
+  {
+   "name": "Skavik",
+   "uv": [
+    0.335449,
+    0.638917,
+    0.663574,
+    0.724719
+   ],
+   "fill": [
+    0.356445,
+    0.644025
+   ]
+  },
+  {
+   "name": "Spriva",
+   "uv": [
+    0.668457,
+    0.638917,
+    0.996582,
+    0.724719
+   ],
+   "fill": [
+    0.875488,
+    0.644025
+   ]
+  },
+  {
+   "name": "Syntrol",
+   "uv": [
+    0.002441,
+    0.729826,
+    0.330566,
+    0.815628
+   ],
+   "fill": [
+    0.007324,
+    0.734934
+   ]
+  },
+  {
+   "name": "Tempron",
+   "uv": [
+    0.335449,
+    0.729826,
+    0.663574,
+    0.815628
+   ],
+   "fill": [
+    0.341797,
+    0.734934
+   ]
+  },
+  {
+   "name": "Torvex",
+   "uv": [
+    0.668457,
+    0.729826,
+    0.996582,
+    0.815628
+   ],
+   "fill": [
+    0.856445,
+    0.734934
+   ]
+  },
+  {
+   "name": "Valdore",
+   "uv": [
+    0.002441,
+    0.820735,
+    0.330566,
+    0.906537
+   ],
+   "fill": [
+    0.007324,
+    0.825843
+   ]
+  },
+  {
+   "name": "Vectivo",
+   "uv": [
+    0.335449,
+    0.820735,
+    0.663574,
+    0.906537
+   ],
+   "fill": [
+    0.340332,
+    0.825843
+   ]
+  },
+  {
+   "name": "Velquor",
+   "uv": [
+    0.668457,
+    0.820735,
+    0.996582,
+    0.906537
+   ],
+   "fill": [
+    0.67334,
+    0.825843
+   ]
+  },
+  {
+   "name": "Vettori",
+   "uv": [
+    0.002441,
+    0.911645,
+    0.330566,
+    0.997446
+   ],
+   "fill": [
+    0.007324,
+    0.916752
+   ]
+  },
+  {
+   "name": "Zaporix",
+   "uv": [
+    0.335449,
+    0.911645,
+    0.663574,
+    0.997446
+   ],
+   "fill": [
+    0.340332,
+    0.916752
+   ]
+  }
+ ],
+ "races": {
+  "kyalami": {
+   "run": 3,
+   "zones": {
+    "meta": "Syntrol",
+    "frenada": "Brakson",
+    "tribuna": "Spriva",
+    "boxes": "Tempron",
+    "aceleracion": "Gripwell",
+    "recta": "Skavik",
+    "curva": "Celvia",
+    "retorno": "Meridex"
+   },
+   "venue": "Kyalami"
+  },
+  "interlagos": {
+   "run": 3,
+   "zones": {
+    "meta": "Spriva",
+    "frenada": "Torvex",
+    "tribuna": "Frizzola",
+    "boxes": "Syntrol",
+    "aceleracion": "Gripwell",
+    "recta": "Satelvo",
+    "curva": "Atlavia",
+    "retorno": "Vettori"
+   },
+   "venue": "Interlagos"
+  },
+  "donington": {
+   "run": 3,
+   "zones": {
+    "meta": "Gripwell",
+    "frenada": "Brakson",
+    "tribuna": "Riptex",
+    "boxes": "Brintek",
+    "aceleracion": "Bitronel",
+    "recta": "Celvia",
+    "curva": "Syntrol",
+    "retorno": "Skavik"
+   },
+   "venue": "Donington Park"
+  },
+  "imola": {
+   "run": 3,
+   "zones": {
+    "meta": "Vectivo",
+    "frenada": "Rodanta",
+    "tribuna": "Vettori",
+    "boxes": "Petravia",
+    "aceleracion": "Kivaro",
+    "recta": "Frizzola",
+    "curva": "BancaOrvini",
+    "retorno": "Tempron"
+   },
+   "venue": "Imola"
+  },
+  "catalunya": {
+   "run": 3,
+   "zones": {
+    "meta": "Cajavia",
+    "frenada": "Brakson",
+    "tribuna": "Atlavia",
+    "boxes": "Iberflux",
+    "aceleracion": "Rodanta",
+    "recta": "Satelvo",
+    "curva": "Spriva",
+    "retorno": "Frizzola"
+   },
+   "venue": "Catalunya · Montmeló"
+  },
+  "monaco": {
+   "run": 3,
+   "zones": {
+    "meta": "Valdore",
+    "frenada": "Skavik",
+    "tribuna": "Nuvessa",
+    "boxes": "Tempron",
+    "aceleracion": "Arelle",
+    "recta": "Celvia",
+    "curva": "Atlavia",
+    "retorno": "BancaOrvini"
+   },
+   "venue": "Montecarlo"
+  },
+  "montreal": {
+   "run": 3,
+   "zones": {
+    "meta": "Meridex",
+    "frenada": "Torvex",
+    "tribuna": "Arelle",
+    "boxes": "Velquor",
+    "aceleracion": "Gripwell",
+    "recta": "Mizora",
+    "curva": "Nuvessa",
+    "retorno": "Celvia"
+   },
+   "venue": "Gilles-Villeneuve"
+  },
+  "magny": {
+   "run": 3,
+   "zones": {
+    "meta": "Velquor",
+    "frenada": "Rodanta",
+    "tribuna": "Nuvessa",
+    "boxes": "Tempron",
+    "aceleracion": "Arelle",
+    "recta": "Brakson",
+    "curva": "Vectivo",
+    "retorno": "Satelvo"
+   },
+   "venue": "Magny-Cours"
+  },
+  "silverstone": {
+   "run": 3,
+   "zones": {
+    "meta": "Brakson",
+    "frenada": "Gripwell",
+    "tribuna": "Vettori",
+    "boxes": "Brintek",
+    "aceleracion": "Atlavia",
+    "recta": "Skavik",
+    "curva": "Syntrol",
+    "retorno": "Meridex"
+   },
+   "venue": "Silverstone"
+  },
+  "hockenheim": {
+   "run": 3,
+   "zones": {
+    "meta": "Torvex",
+    "frenada": "Gripwell",
+    "tribuna": "Alpenring",
+    "boxes": "Brintek",
+    "aceleracion": "Kivaro",
+    "recta": "Montelux",
+    "curva": "Petravia",
+    "retorno": "Tempron"
+   },
+   "venue": "Hockenheimring"
+  },
+  "hungaroring": {
+   "run": 3,
+   "zones": {
+    "meta": "Montelux",
+    "frenada": "Rodanta",
+    "tribuna": "Frizzola",
+    "boxes": "Bitronel",
+    "aceleracion": "Atlavia",
+    "recta": "Meridex",
+    "curva": "Celvia",
+    "retorno": "Skavik"
+   },
+   "venue": "Hungaroring"
+  },
+  "spa": {
+   "run": 3,
+   "zones": {
+    "meta": "Alpenring",
+    "frenada": "Brakson",
+    "tribuna": "Arelle",
+    "boxes": "Velquor",
+    "aceleracion": "Gripwell",
+    "recta": "Montelux",
+    "curva": "Kobaru",
+    "retorno": "Nuvessa"
+   },
+   "venue": "Spa-Francorchamps"
+  },
+  "monza": {
+   "run": 3,
+   "zones": {
+    "meta": "Petravia",
+    "frenada": "Rodanta",
+    "tribuna": "Frizzola",
+    "boxes": "BancaOrvini",
+    "aceleracion": "Vettori",
+    "recta": "Bitronel",
+    "curva": "Vectivo",
+    "retorno": "Kivaro"
+   },
+   "venue": "Monza"
+  },
+  "estoril": {
+   "run": 3,
+   "zones": {
+    "meta": "Atlavia",
+    "frenada": "Skavik",
+    "tribuna": "Iberflux",
+    "boxes": "Tempron",
+    "aceleracion": "Rodanta",
+    "recta": "Satelvo",
+    "curva": "Cajavia",
+    "retorno": "Riptex"
+   },
+   "venue": "Estoril"
+  },
+  "suzuka": {
+   "run": 3,
+   "zones": {
+    "meta": "Kobaru",
+    "frenada": "Torvex",
+    "tribuna": "Zaporix",
+    "boxes": "Mizora",
+    "aceleracion": "Gripwell",
+    "recta": "Kivaro",
+    "curva": "Syntrol",
+    "retorno": "Celvia"
+   },
+   "venue": "Suzuka"
+  },
+  "adelaide": {
+   "run": 3,
+   "zones": {
+    "meta": "Riptex",
+    "frenada": "Brakson",
+    "tribuna": "Spriva",
+    "boxes": "Syntrol",
+    "aceleracion": "Gripwell",
+    "recta": "Meridex",
+    "curva": "Zaporix",
+    "retorno": "Mizora"
+   },
+   "venue": "Adelaida"
+  }
+ }
+}

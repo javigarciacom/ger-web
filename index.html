@@ -205,11 +205,11 @@
         ><button data-key="ArrowDown">−</button><button data-key="ArrowUp">+</button>
       </div>
     </section>
-    <audio id="score" preload="none"></audio>
-    <section id="prologue" hidden>
-      <video id="montage" muted playsinline preload="none" disablepictureinpicture></video>
+    <audio id="score" preload="none" src="assets/seven.mp3"></audio>
+    <section id="prologue" data-edition="racing" hidden>
+      <video id="montage" muted playsinline preload="none" disablepictureinpicture src="assets/video/golden-era-racing.mp4"></video>
       <div id="broadcastID" hidden>
-        <div class="chronicle"><b><em>Golden</em> Era Racing</b><span>Last lap</span></div>
+        <div class="chronicle"><b><em>Golden</em> Era Racing</b></div>
         <div id="slate"></div>
         <div id="splice"></div>
       </div>
@@ -230,7 +230,7 @@
         <button data-act="toJarama">Go to Jarama</button>
         <button data-act="skip">Main menu <b>››</b></button>
       </div>
-      
+      <div id="filmCue">Last lap · Take the wheel</div>
     </section>
     <script type="module" src="js/main.js?v=62"></script>
   </body>

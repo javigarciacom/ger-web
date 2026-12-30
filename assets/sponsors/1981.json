@@ -1,0 +1,498 @@
+{
+ "panels": [
+  {
+   "name": "Arelle",
+   "uv": [
+    0.002441,
+    0.003511,
+    0.330566,
+    0.121489
+   ],
+   "fill": [
+    0.007324,
+    0.010534
+   ]
+  },
+  {
+   "name": "Atlavia",
+   "uv": [
+    0.335449,
+    0.003511,
+    0.663574,
+    0.121489
+   ],
+   "fill": [
+    0.340332,
+    0.010534
+   ]
+  },
+  {
+   "name": "BancaOrvini",
+   "uv": [
+    0.668457,
+    0.003511,
+    0.996582,
+    0.121489
+   ],
+   "fill": [
+    0.686523,
+    0.010534
+   ]
+  },
+  {
+   "name": "Bitronel",
+   "uv": [
+    0.002441,
+    0.128511,
+    0.330566,
+    0.246489
+   ],
+   "fill": [
+    0.007324,
+    0.135534
+   ]
+  },
+  {
+   "name": "Brakson",
+   "uv": [
+    0.335449,
+    0.128511,
+    0.663574,
+    0.246489
+   ],
+   "fill": [
+    0.340332,
+    0.135534
+   ]
+  },
+  {
+   "name": "Fildra",
+   "uv": [
+    0.668457,
+    0.128511,
+    0.996582,
+    0.246489
+   ],
+   "fill": [
+    0.95752,
+    0.135534
+   ]
+  },
+  {
+   "name": "Frizzola",
+   "uv": [
+    0.002441,
+    0.253511,
+    0.330566,
+    0.371489
+   ],
+   "fill": [
+    0.068848,
+    0.260534
+   ]
+  },
+  {
+   "name": "Funkwer",
+   "uv": [
+    0.335449,
+    0.253511,
+    0.663574,
+    0.371489
+   ],
+   "fill": [
+    0.565918,
+    0.26264
+   ]
+  },
+  {
+   "name": "Gripwell",
+   "uv": [
+    0.668457,
+    0.253511,
+    0.996582,
+    0.371489
+   ],
+   "fill": [
+    0.67334,
+    0.260534
+   ]
+  },
+  {
+   "name": "Iberflux",
+   "uv": [
+    0.002441,
+    0.378511,
+    0.330566,
+    0.496489
+   ],
+   "fill": [
+    0.23877,
+    0.385534
+   ]
+  },
+  {
+   "name": "Kobaru",
+   "uv": [
+    0.335449,
+    0.378511,
+    0.663574,
+    0.496489
+   ],
+   "fill": [
+    0.340332,
+    0.385534
+   ]
+  },
+  {
+   "name": "Montelux",
+   "uv": [
+    0.668457,
+    0.378511,
+    0.996582,
+    0.496489
+   ],
+   "fill": [
+    0.690918,
+    0.385534
+   ]
+  },
+  {
+   "name": "Narumo",
+   "uv": [
+    0.002441,
+    0.503511,
+    0.330566,
+    0.621489
+   ],
+   "fill": [
+    0.007324,
+    0.510534
+   ]
+  },
+  {
+   "name": "Ondek",
+   "uv": [
+    0.335449,
+    0.503511,
+    0.663574,
+    0.621489
+   ],
+   "fill": [
+    0.341797,
+    0.510534
+   ]
+  },
+  {
+   "name": "Petravia",
+   "uv": [
+    0.668457,
+    0.503511,
+    0.996582,
+    0.621489
+   ],
+   "fill": [
+    0.67334,
+    0.510534
+   ]
+  },
+  {
+   "name": "Rodanta",
+   "uv": [
+    0.002441,
+    0.628511,
+    0.330566,
+    0.746489
+   ],
+   "fill": [
+    0.007324,
+    0.635534
+   ]
+  },
+  {
+   "name": "Rombel",
+   "uv": [
+    0.335449,
+    0.628511,
+    0.663574,
+    0.746489
+   ],
+   "fill": [
+    0.555664,
+    0.635534
+   ]
+  },
+  {
+   "name": "Skavik",
+   "uv": [
+    0.668457,
+    0.628511,
+    0.996582,
+    0.746489
+   ],
+   "fill": [
+    0.689453,
+    0.635534
+   ]
+  },
+  {
+   "name": "Syntrol",
+   "uv": [
+    0.002441,
+    0.753511,
+    0.330566,
+    0.871489
+   ],
+   "fill": [
+    0.007324,
+    0.760534
+   ]
+  },
+  {
+   "name": "Taviko",
+   "uv": [
+    0.335449,
+    0.753511,
+    0.663574,
+    0.871489
+   ],
+   "fill": [
+    0.401855,
+    0.760534
+   ]
+  },
+  {
+   "name": "Tempron",
+   "uv": [
+    0.668457,
+    0.753511,
+    0.996582,
+    0.871489
+   ],
+   "fill": [
+    0.680664,
+    0.760534
+   ]
+  },
+  {
+   "name": "Valdore",
+   "uv": [
+    0.002441,
+    0.878511,
+    0.330566,
+    0.996489
+   ],
+   "fill": [
+    0.007324,
+    0.885534
+   ]
+  },
+  {
+   "name": "Velquor",
+   "uv": [
+    0.335449,
+    0.878511,
+    0.663574,
+    0.996489
+   ],
+   "fill": [
+    0.340332,
+    0.885534
+   ]
+  },
+  {
+   "name": "Vettori",
+   "uv": [
+    0.668457,
+    0.878511,
+    0.996582,
+    0.996489
+   ],
+   "fill": [
+    0.67334,
+    0.885534
+   ]
+  }
+ ],
+ "races": {
+  "longbeach": {
+   "run": 2,
+   "zones": {
+    "meta": "Syntrol",
+    "frenada": "Brakson",
+    "tribuna": "Fildra",
+    "boxes": "Taviko",
+    "aceleracion": "Gripwell",
+    "recta": "Kobaru"
+   },
+   "venue": "Long Beach"
+  },
+  "jacarepagua": {
+   "run": 2,
+   "zones": {
+    "meta": "Atlavia",
+    "frenada": "Rodanta",
+    "tribuna": "Frizzola",
+    "boxes": "Syntrol",
+    "aceleracion": "Skavik",
+    "recta": "Vettori"
+   },
+   "venue": "Jacarepaguá"
+  },
+  "buenosaires": {
+   "run": 2,
+   "zones": {
+    "meta": "Iberflux",
+    "frenada": "Brakson",
+    "tribuna": "Fildra",
+    "boxes": "Tempron",
+    "aceleracion": "Gripwell",
+    "recta": "BancaOrvini"
+   },
+   "venue": "Buenos Aires"
+  },
+  "imola": {
+   "run": 2,
+   "zones": {
+    "meta": "Bitronel",
+    "frenada": "Rodanta",
+    "tribuna": "Vettori",
+    "boxes": "Petravia",
+    "aceleracion": "Frizzola",
+    "recta": "BancaOrvini"
+   },
+   "venue": "Imola"
+  },
+  "zolder": {
+   "run": 2,
+   "zones": {
+    "meta": "Rombel",
+    "frenada": "Brakson",
+    "tribuna": "Arelle",
+    "boxes": "Montelux",
+    "aceleracion": "Gripwell",
+    "recta": "Ondek"
+   },
+   "venue": "Zolder"
+  },
+  "monaco": {
+   "run": 2,
+   "zones": {
+    "meta": "Valdore",
+    "frenada": "Skavik",
+    "tribuna": "Fildra",
+    "boxes": "Tempron",
+    "aceleracion": "Atlavia",
+    "recta": "BancaOrvini"
+   },
+   "venue": "Montecarlo"
+  },
+  "jarama": {
+   "run": 2,
+   "zones": {
+    "meta": "Iberflux",
+    "frenada": "Rodanta",
+    "tribuna": "Atlavia",
+    "boxes": "Tempron",
+    "aceleracion": "Vettori",
+    "recta": "Frizzola"
+   },
+   "venue": "Jarama"
+  },
+  "dijon": {
+   "run": 2,
+   "zones": {
+    "meta": "Velquor",
+    "frenada": "Brakson",
+    "tribuna": "Arelle",
+    "boxes": "Taviko",
+    "aceleracion": "Gripwell",
+    "recta": "Kobaru"
+   },
+   "venue": "Dijon-Prenois"
+  },
+  "silverstone": {
+   "run": 2,
+   "zones": {
+    "meta": "Gripwell",
+    "frenada": "Brakson",
+    "tribuna": "Skavik",
+    "boxes": "Syntrol",
+    "aceleracion": "Atlavia",
+    "recta": "Montelux"
+   },
+   "venue": "Silverstone"
+  },
+  "hockenheim": {
+   "run": 2,
+   "zones": {
+    "meta": "Funkwer",
+    "frenada": "Gripwell",
+    "tribuna": "Kobaru",
+    "boxes": "Tempron",
+    "aceleracion": "Narumo",
+    "recta": "Skavik"
+   },
+   "venue": "Hockenheimring"
+  },
+  "osterreichring": {
+   "run": 2,
+   "zones": {
+    "meta": "Tempron",
+    "frenada": "Skavik",
+    "tribuna": "Arelle",
+    "boxes": "Petravia",
+    "aceleracion": "Rodanta",
+    "recta": "Valdore"
+   },
+   "venue": "Österreichring"
+  },
+  "zandvoort": {
+   "run": 2,
+   "zones": {
+    "meta": "Montelux",
+    "frenada": "Gripwell",
+    "tribuna": "Ondek",
+    "boxes": "Bitronel",
+    "aceleracion": "Rombel",
+    "recta": "Frizzola"
+   },
+   "venue": "Zandvoort"
+  },
+  "monza": {
+   "run": 2,
+   "zones": {
+    "meta": "Petravia",
+    "frenada": "Rodanta",
+    "tribuna": "Fildra",
+    "boxes": "BancaOrvini",
+    "aceleracion": "Vettori",
+    "recta": "Bitronel"
+   },
+   "venue": "Monza"
+  },
+  "montreal": {
+   "run": 2,
+   "zones": {
+    "meta": "Rombel",
+    "frenada": "Brakson",
+    "tribuna": "Arelle",
+    "boxes": "Velquor",
+    "aceleracion": "Gripwell",
+    "recta": "Taviko"
+   },
+   "venue": "Île Notre-Dame"
+  },
+  "caesars": {
+   "run": 2,
+   "zones": {
+    "meta": "Taviko",
+    "frenada": "Skavik",
+    "tribuna": "Atlavia",
+    "boxes": "Syntrol",
+    "aceleracion": "Bitronel",
+    "recta": "Kobaru"
+   },
+   "venue": "Las Vegas · Caesars Palace"
+  }
+ }
+}

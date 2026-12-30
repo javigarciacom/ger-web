@@ -1,0 +1,199 @@
+{
+ "panels": [
+  {
+   "name": "Frizzola",
+   "uv": [
+    0.002441,
+    0.007022,
+    0.330566,
+    0.242978
+   ],
+   "fill": [
+    0.067383,
+    0.021067
+   ]
+  },
+  {
+   "name": "Funkwer",
+   "uv": [
+    0.335449,
+    0.007022,
+    0.663574,
+    0.242978
+   ],
+   "fill": [
+    0.385742,
+    0.033708
+   ]
+  },
+  {
+   "name": "Gripwell",
+   "uv": [
+    0.668457,
+    0.007022,
+    0.996582,
+    0.242978
+   ],
+   "fill": [
+    0.682129,
+    0.021067
+   ]
+  },
+  {
+   "name": "Kappale",
+   "uv": [
+    0.002441,
+    0.257022,
+    0.330566,
+    0.492978
+   ],
+   "fill": [
+    0.303223,
+    0.271067
+   ]
+  },
+  {
+   "name": "Lubrion",
+   "uv": [
+    0.335449,
+    0.257022,
+    0.663574,
+    0.492978
+   ],
+   "fill": [
+    0.395996,
+    0.401685
+   ]
+  },
+  {
+   "name": "Lumifex",
+   "uv": [
+    0.668457,
+    0.257022,
+    0.996582,
+    0.492978
+   ],
+   "fill": [
+    0.682129,
+    0.405899
+   ]
+  },
+  {
+   "name": "Petravia",
+   "uv": [
+    0.002441,
+    0.507022,
+    0.330566,
+    0.742978
+   ],
+   "fill": [
+    0.23877,
+    0.575843
+   ]
+  },
+  {
+   "name": "Rodanta",
+   "uv": [
+    0.335449,
+    0.507022,
+    0.663574,
+    0.742978
+   ],
+   "fill": [
+    0.649414,
+    0.525281
+   ]
+  },
+  {
+   "name": "Valdore",
+   "uv": [
+    0.668457,
+    0.507022,
+    0.996582,
+    0.742978
+   ],
+   "fill": [
+    0.953125,
+    0.521067
+   ]
+  },
+  {
+   "name": "Voltera",
+   "uv": [
+    0.002441,
+    0.757022,
+    0.330566,
+    0.992978
+   ],
+   "fill": [
+    0.010254,
+    0.771067
+   ]
+  }
+ ],
+ "races": {
+  "silverstone": {
+   "run": 1,
+   "zones": {
+    "meta": "Gripwell",
+    "frenada": "Lubrion",
+    "tribuna": "Kappale"
+   },
+   "venue": "Silverstone"
+  },
+  "monaco": {
+   "run": 1,
+   "zones": {
+    "meta": "Valdore",
+    "frenada": "Rodanta",
+    "tribuna": "Frizzola"
+   },
+   "venue": "Montecarlo"
+  },
+  "indianapolis": {
+   "run": 1,
+   "zones": {
+    "meta": "Lubrion",
+    "frenada": "Gripwell",
+    "tribuna": "Voltera"
+   },
+   "venue": "Indianápolis · óvalo"
+  },
+  "bremgarten": {
+   "run": 1,
+   "zones": {
+    "meta": "Valdore",
+    "frenada": "Lumifex",
+    "tribuna": "Funkwer"
+   },
+   "venue": "Bremgarten"
+  },
+  "spa": {
+   "run": 1,
+   "zones": {
+    "meta": "Voltera",
+    "frenada": "Gripwell",
+    "tribuna": "Lumifex"
+   },
+   "venue": "Spa-Francorchamps"
+  },
+  "reims": {
+   "run": 1,
+   "zones": {
+    "meta": "Petravia",
+    "frenada": "Voltera",
+    "tribuna": "Frizzola"
+   },
+   "venue": "Reims-Gueux"
+  },
+  "monza": {
+   "run": 1,
+   "zones": {
+    "meta": "Rodanta",
+    "frenada": "Petravia",
+    "tribuna": "Kappale"
+   },
+   "venue": "Monza"
+  }
+ }
+}
