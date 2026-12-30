@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-indigo44",
+  "year": 1976,
+  "model": "Nordvik N76",
+  "driver": "Bj\u00f6rn Sandell",
+  "eye": [
+    0,
+    0.752,
+    -0.03
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.8,
+        0.3,
+        -1.3
+      ],
+      "radius": 0.3,
+      "width": 0.27
+    },
+    "FR": {
+      "centre": [
+        0.8,
+        0.3,
+        -1.3
+      ],
+      "radius": 0.3,
+      "width": 0.27
+    },
+    "RL": {
+      "centre": [
+        -0.81,
+        0.35,
+        1.3
+      ],
+      "radius": 0.35,
+      "width": 0.47
+    },
+    "RR": {
+      "centre": [
+        0.81,
+        0.35,
+        1.3
+      ],
+      "radius": 0.35,
+      "width": 0.47
+    }
+  }
+}

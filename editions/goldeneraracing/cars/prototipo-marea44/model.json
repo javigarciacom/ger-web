@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-marea44",
+  "year": 1967,
+  "model": "Nordvik N67",
+  "driver": "Lars Brandell",
+  "eye": [
+    0,
+    0.752,
+    0.12
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.79,
+        0.314,
+        -1.215
+      ],
+      "radius": 0.314,
+      "width": 0.236
+    },
+    "FR": {
+      "centre": [
+        0.79,
+        0.314,
+        -1.215
+      ],
+      "radius": 0.314,
+      "width": 0.236
+    },
+    "RL": {
+      "centre": [
+        -0.795,
+        0.354,
+        1.215
+      ],
+      "radius": 0.354,
+      "width": 0.318
+    },
+    "RR": {
+      "centre": [
+        0.795,
+        0.354,
+        1.215
+      ],
+      "radius": 0.354,
+      "width": 0.318
+    }
+  }
+}

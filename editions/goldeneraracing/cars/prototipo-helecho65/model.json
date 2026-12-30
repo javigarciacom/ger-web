@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-helecho65",
+  "year": 1993,
+  "model": "Merrow M93",
+  "driver": "Adrian Fenwick",
+  "eye": [
+    0,
+    0.752,
+    -0.23
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.82,
+        0.322,
+        -1.4
+      ],
+      "radius": 0.322,
+      "width": 0.3
+    },
+    "FR": {
+      "centre": [
+        0.82,
+        0.322,
+        -1.4
+      ],
+      "radius": 0.322,
+      "width": 0.3
+    },
+    "RL": {
+      "centre": [
+        -0.805,
+        0.338,
+        1.4
+      ],
+      "radius": 0.338,
+      "width": 0.385
+    },
+    "RR": {
+      "centre": [
+        0.805,
+        0.338,
+        1.4
+      ],
+      "radius": 0.338,
+      "width": 0.385
+    }
+  }
+}

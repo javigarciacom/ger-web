@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-pizarra31",
+  "year": 1981,
+  "model": "Ridgeway RW81",
+  "driver": "Wade Harmon",
+  "eye": [
+    0,
+    0.752,
+    -0.18
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.86,
+        0.301,
+        -1.35
+      ],
+      "radius": 0.301,
+      "width": 0.33
+    },
+    "FR": {
+      "centre": [
+        0.86,
+        0.301,
+        -1.35
+      ],
+      "radius": 0.301,
+      "width": 0.33
+    },
+    "RL": {
+      "centre": [
+        -0.8,
+        0.33,
+        1.35
+      ],
+      "radius": 0.33,
+      "width": 0.457
+    },
+    "RR": {
+      "centre": [
+        0.8,
+        0.33,
+        1.35
+      ],
+      "radius": 0.33,
+      "width": 0.457
+    }
+  }
+}

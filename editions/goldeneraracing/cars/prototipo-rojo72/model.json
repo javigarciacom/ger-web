@@ -1,0 +1,48 @@
+{
+  "id": "prototipo-rojo72",
+  "model": "Prototipo H16",
+  "driver": "Prototipo 72",
+  "eye": [
+    0,
+    0.752,
+    0.12
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.772,
+        0.312,
+        -1.215
+      ],
+      "radius": 0.312,
+      "width": 0.235
+    },
+    "FR": {
+      "centre": [
+        0.772,
+        0.312,
+        -1.215
+      ],
+      "radius": 0.312,
+      "width": 0.235
+    },
+    "RL": {
+      "centre": [
+        -0.782,
+        0.348,
+        1.215
+      ],
+      "radius": 0.348,
+      "width": 0.32
+    },
+    "RR": {
+      "centre": [
+        0.782,
+        0.348,
+        1.215
+      ],
+      "radius": 0.348,
+      "width": 0.32
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-lila59",
+  "year": 1969,
+  "model": "Prototipo V8",
+  "driver": "Prototipo 59",
+  "eye": [
+    0,
+    0.752,
+    0.12
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.79,
+        0.315,
+        -1.215
+      ],
+      "radius": 0.315,
+      "width": 0.29
+    },
+    "FR": {
+      "centre": [
+        0.79,
+        0.315,
+        -1.215
+      ],
+      "radius": 0.315,
+      "width": 0.29
+    },
+    "RL": {
+      "centre": [
+        -0.8,
+        0.36,
+        1.215
+      ],
+      "radius": 0.36,
+      "width": 0.38
+    },
+    "RR": {
+      "centre": [
+        0.8,
+        0.36,
+        1.215
+      ],
+      "radius": 0.36,
+      "width": 0.38
+    }
+  }
+}

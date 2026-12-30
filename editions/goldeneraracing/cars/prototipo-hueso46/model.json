@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-hueso46",
+  "year": 1950,
+  "model": "Albor A46",
+  "driver": "Tom\u00e1s Olmedo",
+  "eye": [
+    0,
+    0.867,
+    -0.13
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.665,
+        0.352,
+        -1.2
+      ],
+      "radius": 0.352,
+      "width": 0.165
+    },
+    "FR": {
+      "centre": [
+        0.665,
+        0.352,
+        -1.2
+      ],
+      "radius": 0.352,
+      "width": 0.165
+    },
+    "RL": {
+      "centre": [
+        -0.665,
+        0.37,
+        1.2
+      ],
+      "radius": 0.37,
+      "width": 0.185
+    },
+    "RR": {
+      "centre": [
+        0.665,
+        0.37,
+        1.2
+      ],
+      "radius": 0.37,
+      "width": 0.185
+    }
+  }
+}

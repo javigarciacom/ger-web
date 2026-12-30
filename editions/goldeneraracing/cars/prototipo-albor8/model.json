@@ -1,0 +1,50 @@
+{
+  "id": "prototipo-albor8",
+  "model": "Albor A8",
+  "driver": "Nicol\u00e1s R\u00edos",
+  "eye": [
+    0,
+    0.742,
+    0.071
+  ],
+  "rpmScale": 12000,
+  "flexSleeves": true,
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.782,
+        0.307,
+        -1.23
+      ],
+      "radius": 0.307,
+      "width": 0.204
+    },
+    "FR": {
+      "centre": [
+        0.782,
+        0.307,
+        -1.23
+      ],
+      "radius": 0.307,
+      "width": 0.204
+    },
+    "RL": {
+      "centre": [
+        -0.782,
+        0.344,
+        1.23
+      ],
+      "radius": 0.344,
+      "width": 0.266
+    },
+    "RR": {
+      "centre": [
+        0.782,
+        0.344,
+        1.23
+      ],
+      "radius": 0.344,
+      "width": 0.266
+    }
+  }
+}

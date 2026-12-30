@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-plata38",
+  "year": 1950,
+  "model": "Falken F38",
+  "driver": "Konrad Weiler",
+  "eye": [
+    0,
+    0.867,
+    0.53
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.665,
+        0.352,
+        -1.21
+      ],
+      "radius": 0.352,
+      "width": 0.15
+    },
+    "FR": {
+      "centre": [
+        0.665,
+        0.352,
+        -1.21
+      ],
+      "radius": 0.352,
+      "width": 0.15
+    },
+    "RL": {
+      "centre": [
+        -0.665,
+        0.366,
+        1.21
+      ],
+      "radius": 0.366,
+      "width": 0.165
+    },
+    "RR": {
+      "centre": [
+        0.665,
+        0.366,
+        1.21
+      ],
+      "radius": 0.366,
+      "width": 0.165
+    }
+  }
+}

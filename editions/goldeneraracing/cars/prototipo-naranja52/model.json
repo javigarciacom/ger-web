@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-naranja52",
+  "year": 1950,
+  "model": "Veldkamp K52",
+  "driver": "Pieter Veenstra",
+  "eye": [
+    0,
+    0.867,
+    -0.13
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.665,
+        0.352,
+        -1.2
+      ],
+      "radius": 0.352,
+      "width": 0.158
+    },
+    "FR": {
+      "centre": [
+        0.665,
+        0.352,
+        -1.2
+      ],
+      "radius": 0.352,
+      "width": 0.158
+    },
+    "RL": {
+      "centre": [
+        -0.665,
+        0.37,
+        1.2
+      ],
+      "radius": 0.37,
+      "width": 0.18
+    },
+    "RR": {
+      "centre": [
+        0.665,
+        0.37,
+        1.2
+      ],
+      "radius": 0.37,
+      "width": 0.18
+    }
+  }
+}

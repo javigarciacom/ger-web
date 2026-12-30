@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-carbon31",
+  "year": 1950,
+  "model": "Ridgeway RW31",
+  "driver": "Walt Hadley",
+  "eye": [
+    0,
+    0.867,
+    0.58
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.665,
+        0.362,
+        -1.26
+      ],
+      "radius": 0.362,
+      "width": 0.162
+    },
+    "FR": {
+      "centre": [
+        0.665,
+        0.362,
+        -1.26
+      ],
+      "radius": 0.362,
+      "width": 0.162
+    },
+    "RL": {
+      "centre": [
+        -0.665,
+        0.374,
+        1.26
+      ],
+      "radius": 0.374,
+      "width": 0.18
+    },
+    "RR": {
+      "centre": [
+        0.665,
+        0.374,
+        1.26
+      ],
+      "radius": 0.374,
+      "width": 0.18
+    }
+  }
+}

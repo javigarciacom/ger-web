@@ -1,0 +1,49 @@
+{
+  "id": "prototipo-verde14",
+  "year": 1950,
+  "model": "Glenwick G14",
+  "driver": "Arthur Penrose",
+  "eye": [
+    0,
+    0.867,
+    0.53
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.665,
+        0.355,
+        -1.21
+      ],
+      "radius": 0.355,
+      "width": 0.168
+    },
+    "FR": {
+      "centre": [
+        0.665,
+        0.355,
+        -1.21
+      ],
+      "radius": 0.355,
+      "width": 0.168
+    },
+    "RL": {
+      "centre": [
+        -0.665,
+        0.37,
+        1.21
+      ],
+      "radius": 0.37,
+      "width": 0.188
+    },
+    "RR": {
+      "centre": [
+        0.665,
+        0.37,
+        1.21
+      ],
+      "radius": 0.37,
+      "width": 0.188
+    }
+  }
+}
