@@ -4,12 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="robots" content="noindex, nofollow, noimageindex, nosnippet" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#172431" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-180.png" />
     <title>Golden Era Racing · Grand Prix</title>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23d52b15'/%3E%3Ctext x='7' y='47' font-size='42' font-family='Arial' font-weight='900' font-style='italic' fill='white'%3E27%3C/text%3E%3C/svg%3E"
     />
-    <link rel="stylesheet" href="style.css?v=54" />
+    <link rel="stylesheet" href="style.css?v=55" />
   </head>
   <body>
     <aside id="grid67" role="status" hidden>Preparing the grid…</aside>
@@ -148,6 +153,9 @@
       <aside id="plate"></aside>
       <aside id="route-preview" aria-label="Circuit view"></aside>
       <div class="menu-actions">
+        <button id="install" aria-label="Install game" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg><span>Install game</span>
+        </button>
         <button id="music" data-act="music" aria-label="Music" aria-pressed="false">
           <svg aria-hidden="true"><use href="#sound" /></svg><span>Music</span>
         </button>
@@ -163,6 +171,9 @@
         <button data-act="showall" autofocus>View full table</button>
         <button data-act="music" id="final-music" aria-label="Music"><svg aria-hidden="true"><use href="#sound" /></svg></button>
       </footer>
+    </dialog>
+    <dialog id="install-guide" aria-labelledby="install-title">
+      <form method="dialog"><h3 id="install-title">Install game</h3><p></p><button>Back</button></form>
     </dialog>
     <dialog id="decision" aria-labelledby="question" aria-describedby="consequence">
       <h3 id="question"></h3><p id="consequence"></p>
@@ -200,9 +211,23 @@
         <div class="rev"><div></div></div>
       </div>
       <div id="touch">
-        <button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button
-        ><button data-act="camera">C</button><button data-act="pause">Ⅱ</button
-        ><button data-key="ArrowDown">−</button><button data-key="ArrowUp">+</button>
+        <div id="driving-tools">
+          <button id="centre" aria-label="Centre steering" hidden>
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></svg>
+          </button>
+          <button data-act="camera" aria-label="Camera">
+            <svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></svg>
+          </button>
+          <button data-act="pause" aria-label="Pause">
+            <svg viewBox="0 0 24 24" style="stroke-width:4"><path d="M8 4v16M16 4v16"/></svg>
+          </button>
+        </div>
+        <div id="wheel" role="group" aria-label="Steering"><div><i></i></div></div>
+        <div id="pedals" role="group" aria-label="Pedals">
+          <div id="brake"><b>Brake</b></div>
+          <div id="gas"><b>Gas</b></div>
+        </div>
+        <div id="rotate">Rotate your phone to play in landscape</div>
       </div>
     </section>
     <audio id="score" preload="none" src="assets/seven.mp3"></audio>
@@ -232,6 +257,6 @@
       </div>
       <div id="filmCue">Last lap · Take the wheel</div>
     </section>
-    <script type="module" src="js/main.js?v=62"></script>
+    <script type="module" src="js/main.js?v=64"></script>
   </body>
 </html>
