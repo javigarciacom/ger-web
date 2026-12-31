@@ -10,6 +10,11 @@ El sonido opcional de Indianapolis 500 procede de la grabación de dririthlan
 https://www.youtube.com/watch?v=Ef5osR5Zbdc&t=32s
 Las licencias de las bibliotecas no cubren la grabación, los carteles ni las
 marcas históricas. Sus derechos corresponden a sus respectivos titulares.
+Workshops of the Box screen
+Architecture, furniture and lighting made for this game with Blender (scripts/box).
+Textures, skies and some objects from Poly Haven, CC0 1.0 (https://polyhaven.com/license).
+Car and team stories from the author's own archive.
+
 F1 Golden Era · Grabaciones de motores
 
 Autor de las grabaciones originales: Edvvc (Ed Pond), Wikimedia Commons.

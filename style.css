@@ -3495,3 +3495,75 @@ html[lang=en] .switch input:checked + span::after { content: 'On'; }
   #menu #sheet:not(.home,.garage,.calendar,.courses,.briefing) ~ .menu-actions { display: none; }
   #hud.mobile:has(#centre:not([hidden])) #pb { top: calc(var(--top) + 48px); right: var(--right); }
 }
+
+/* The Box: one car in the workshop of its season (Golden Era Racing). */
+.garage-actions { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: .56rem; }
+.garage-actions > :only-child { grid-column: 1 / -1; }
+.garage-actions small { font: normal .82rem Barlow, sans-serif; margin-top: .15rem; }
+.garage-actions .choice small { color: #d6dfe2; }
+#menu:has(#sheet.box) { --column: max(23vw, 19rem); background: none; }
+/* So much text sits better on a plain column than on the slanted one. */
+#menu:has(#sheet.box)::before { clip-path: none; width: calc(var(--column) + 4vw); }
+#menu:has(#sheet.box) > :is(#orbit, #broadcast, #plate, #route-preview) { display: none; }
+#box { position: absolute; inset: 0; background: #0b0a09; }
+#menu > #box { z-index: -1; }
+#menu:has(#sheet.box) { z-index: 1; isolation: isolate; }
+#box canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+#box canvas:active { cursor: grabbing; }
+#box p { position: absolute; left: 70%; top: 46%; transform: translateX(-50%); margin: 0; color: var(--paper); font-size: 1.05rem; text-align: center; max-width: 24rem; pointer-events: none; }
+.box-views { position: absolute; right: 2vw; bottom: 3.2vh; display: flex; gap: .3rem; }
+.box-views button { color: var(--paper); background: #14110ecc; padding: .5rem .8rem; min-height: 2.6rem; font-size: .95rem; }
+.box-views button:hover, .box-views button:focus-visible { background: #3a332b; }
+.box-views [data-view][aria-pressed=true] { background: var(--paper); color: var(--ink); }
+.box-views .box-bare { margin-left: .8rem; }
+#menu #sheet.box { width: var(--column); left: 2vw; gap: 1.4vh; padding-bottom: 3.2vh; overflow: hidden; }
+/* One face for the headings and the buttons, one size for the text. */
+#sheet.box header { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .6rem; row-gap: 1.6vh; }
+#sheet.box header .kicker { flex: 0 0 100%; }
+#sheet.box h3 { font-size: clamp(1.7rem, 2.7vw, 3rem); letter-spacing: 0; }
+#sheet.box abbr { color: var(--muted); font-weight: 600; text-decoration: none; }
+#sheet.box .box-step { margin-left: auto; align-self: center; }
+#sheet.box h4 { margin: 0 0 .5rem; font: normal 1.45rem/1 Grid, Impact, sans-serif; letter-spacing: 0; text-transform: uppercase; color: var(--ink); }
+.box-step { display: flex; align-items: center; gap: .3rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.box-step button { min-width: 2.2rem; min-height: 2.2rem; display: grid; place-items: center; border: 1px solid var(--rule); }
+.box-step button:hover, .box-step button:focus-visible { background: var(--ink); color: var(--paper); }
+.box-step svg { width: 1em; transform: rotate(90deg); }
+.box-step button:first-child svg { transform: rotate(-90deg); }
+#sheet.box .box-copy { flex: 1 1 0; min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: var(--blue) transparent; padding-right: .6rem; user-select: text; font-size: 1rem; }
+#sheet .box-copy p { margin: 0; font-size: inherit; line-height: 1.45; color: var(--ink); font-weight: 500; }
+.box-specs { margin: .9rem 0; border-bottom: 1px solid var(--rule); }
+.box-specs div { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--rule); padding: .24rem 0; }
+.box-specs dt { color: var(--muted); }
+.box-specs dd { margin: 0; font-weight: 600; text-align: right; }
+.box-meters { display: grid; grid-template-columns: 1fr 1fr; gap: .2rem 1.2rem; margin-bottom: 1rem; color: var(--muted); }
+.box-meters i { display: block; height: .38rem; margin-top: .2rem; background: linear-gradient(90deg, var(--red) var(--share), var(--rule) 0); }
+.box-meters small { grid-column: 1 / -1; font-size: .92rem; }
+.box-line { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr)); gap: .35rem; }
+#sheet .box-copy p + h4 { margin-top: 1.1rem; }
+.box-line button { justify-content: flex-start; gap: .5rem; min-height: 2.2rem; padding: .3rem .55rem; border: 1px solid var(--rule); font-size: 1rem; }
+.box-line button:hover, .box-line button:focus-visible { background: var(--ink); color: var(--paper); }
+.box-line [aria-pressed=true] { border-color: var(--red); box-shadow: inset .2rem 0 var(--red); }
+.box-actions { display: flex; gap: .45rem; }
+#sheet.box .box-actions button { flex: 1 1 auto; width: auto; gap: .5em; min-height: 2.7em; padding: .5em .65em; font-size: clamp(1.05rem, 1.38vw, 1.6rem); white-space: nowrap; }
+#daylight { position: fixed; inset: 0; z-index: 150; background: #fff6e4; opacity: 0; pointer-events: none; }
+.box-leaving :is(.box-views, .menu-actions) { display: none; }
+.box-leaving #menu:has(#sheet.box) #sheet, .box-leaving #menu:has(#sheet.box)::before,
+.box-bare #menu:has(#sheet.box) #sheet, .box-bare #menu:has(#sheet.box)::before { visibility: hidden; }
+@media (max-width: 799px) and (min-height: 480px) {
+  #menu #sheet.box { width: 90%; left: 5%; }
+  #menu:has(#sheet.box)::before { width: 100%; clip-path: inset(27% 0 0); }
+  #box p { left: 50%; top: 18%; }
+  .box-views { left: 3%; right: 3%; bottom: 2.5vh; flex-wrap: wrap; justify-content: center; }
+  .box-views .box-bare { margin-left: 0; }
+  body:not(.box-bare) .box-views { inset: 1.5vh auto auto 3%; }
+  body:not(.box-bare) .box-views [data-view] { display: none; }
+}
+@media (max-height: 479px) {
+  #menu:has(#sheet.box)::before { width: 40.5%; }
+  #menu #sheet.box ~ .menu-actions { left: auto; right: 2%; }
+  #menu #sheet.box { left: 1.5%; width: 37.5%; gap: .4rem; padding-block: 2vh; }
+  #sheet.box .box-actions button { font-size: 1.05rem; }
+  body:not(.box-bare) .box-views [data-view] { display: none; }
+  .box-views button { min-height: 2.4rem; padding: .3rem .55rem; font-size: .85rem; }
+  .garage-actions small { display: none; }
+}

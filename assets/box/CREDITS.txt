@@ -1,0 +1,4 @@
+Workshops of the Box screen
+Architecture, furniture and lighting made for this game with Blender (scripts/box).
+Textures, skies and some objects from Poly Haven, CC0 1.0 (https://polyhaven.com/license).
+Car and team stories from the author's own archive.
