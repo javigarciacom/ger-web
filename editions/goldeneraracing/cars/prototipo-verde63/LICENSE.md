@@ -1,4 +1,4 @@
-# Prototipo verde nº 63 (1969)
+# Teralis 4X-69 nº 63 (1969)
 
 Diseño ficticio y original de F1 Golden Era. Geometría y texturas generadas con
 `scripts/prototipos/verde63.py` a partir de una imagen aportada por el propietario

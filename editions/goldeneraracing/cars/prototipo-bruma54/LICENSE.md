@@ -1,4 +1,4 @@
-# Bruma B6 nº 54 (1967)
+# Silbern F6-67 nº 54 (1967)
 
 Diseño ficticio y original de F1 Golden Era. Geometría y texturas generadas con
 `scripts/prototipos/bruma54.py` a partir de una imagen aportada por el propietario

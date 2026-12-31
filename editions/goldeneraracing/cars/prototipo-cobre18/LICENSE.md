@@ -1,4 +1,4 @@
-# Falken F88 nº 18 (1988)
+# Solvex T4-88 nº 18 (1988)
 
 Diseño ficticio y original de Golden Era Racing. Geometría y texturas generadas con
 `scripts/prototipos/cobre18.py` a partir de una imagen aportada por el propietario

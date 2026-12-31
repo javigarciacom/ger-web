@@ -1,4 +1,4 @@
-# Prototipo rojo nº 19 (1969)
+# Orvella A8-69 nº 19 (1969)
 
 Diseño ficticio y original de F1 Golden Era. Geometría y texturas generadas con
 `scripts/prototipos/rojo19.py` a partir de una imagen aportada por el propietario

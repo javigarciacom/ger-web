@@ -1,4 +1,4 @@
-# Prototipo negro nº 47 (1969)
+# Corvane F8-69 nº 47 (1969)
 
 Diseño ficticio y original de F1 Golden Era. Geometría y texturas generadas con
 `scripts/prototipos/negro47.py` a partir de una imagen aportada por el propietario

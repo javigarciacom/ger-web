@@ -1,4 +1,4 @@
-# Prototipo carmín nº 87 (1981)
+# Veltrion V6T-81 nº 87 (1981)
 
 Diseño ficticio y original de F1 Golden Era. Geometría y texturas generadas con
 `scripts/prototipos/carmin87.py` a partir de una imagen aportada por el propietario

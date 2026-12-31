@@ -1,4 +1,4 @@
-# Nordvik N93 nº 44 (1993)
+# Pampero V12-93 nº 44 (1993)
 
 Diseño ficticio y original de Golden Era Racing. Geometría y texturas generadas con
 `scripts/prototipos/marino44.py` a partir de una imagen aportada por el propietario
