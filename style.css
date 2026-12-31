@@ -3379,7 +3379,7 @@ html[lang=en] .switch input:checked + span::after { content: 'On'; }
   transition: opacity .16s;
 }
 #wheel.held, #pedals.held { opacity: .92; }
-#wheel { left: 0; width: 49%; --travel: clamp(54px, 10vw, 100px); }
+#wheel { left: 0; width: 49%; --travel: clamp(64px, 12.5vw, 120px); }
 #wheel.tilt:not(.held) { opacity: calc(var(--idle) * .65); }
 #wheel > div {
   position: absolute;
