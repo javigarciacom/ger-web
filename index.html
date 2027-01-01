@@ -17,7 +17,17 @@
     <link rel="stylesheet" href="style.css?v=55" />
   </head>
   <body>
-    <aside id="grid67" role="status" hidden>Preparing the grid…</aside>
+    <aside id="grid67" class="loader on creep" role="status">
+      <div class="loader-body">
+        <div class="dial" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="57"/>
+            <path class="redline" pathLength="240" d="M16.7 85.0A50 50 0 1 1 103.3 85.0"/><path class="minor" pathLength="240" d="M16.7 85.0A50 50 0 1 1 103.3 85.0"/><path class="major" pathLength="240" d="M18.0 84.2A48.5 48.5 0 1 1 102.0 84.2"/>
+            <text x="29.7" y="81.1">0</text><text x="25.0" y="63.6">1</text><text x="29.7" y="46.1">2</text><text x="42.5" y="33.3">3</text><text x="60.0" y="28.6">4</text><text x="77.5" y="33.3">5</text><text x="90.3" y="46.1">6</text><text x="95.0" y="63.6">7</text><text x="90.3" y="81.1">8</text></svg>
+          <i class="needle"><i></i></i>
+        </div>
+        <div class="loader-text"><small></small><b>Loading…</b><span aria-hidden="true"></span></div>
+      </div>
+    </aside>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
       <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4C10 0 14 8 20 4v10c-6 4-10-4-15 0"/><path d="M5 9c5-4 9 4 15 0m-10-5v10m5-9v10"/></symbol>
       <symbol id="players" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2 20v-1a7 5 0 0 1 14 0v1M16 5a3.5 3.5 0 0 1 0 7m2 3q4 1 4 5"/></symbol>
@@ -46,6 +56,7 @@
       <symbol id="shrink" viewBox="0 0 24 24"><path d="M10 4v6H4m10-6v6h6M4 14h6v6m4 0v-6h6" /></symbol>
     </svg>
     <canvas id="view"></canvas>
+    <aside id="scene-loader" role="status"></aside>
     <div id="cover-flag" aria-hidden="true"></div>
     <aside id="graphics-status" role="status" hidden>
       The picture was interrupted. Trying to restore the graphics…
@@ -148,7 +159,6 @@
             <h1><span>Golden</span> Era Racing</h1><div class="series">1950 – 1993</div>
           </div>
         </div>
-        Preparing the circuit…
       </section>
       <aside id="plate"></aside>
       <aside id="route-preview" aria-label="Circuit view"></aside>

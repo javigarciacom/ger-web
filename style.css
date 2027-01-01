@@ -1588,7 +1588,7 @@ td small {
 #signal[data-flag="SWE"] { --flag:linear-gradient(90deg,transparent 32%,#ffca24 32% 44%,transparent 44%),linear-gradient(#16659a 40%,#ffca24 40% 60%,#16659a 60%); }
 
 #graphics-status button { margin: 1rem auto; }
-#graphics-status, #grid67 {
+#graphics-status {
   position: fixed;
   inset: 0;
   z-index: 100;
@@ -1599,6 +1599,58 @@ td small {
   font: 600 1.1rem system-ui;
 }
 #graphics-status { z-index: 200; }
+
+/* Loading: the same rev counter over the whole screen, over the scene behind
+   a menu and in the workshop. `--clear-*` is what a panel takes of the area. */
+.loader {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--clear-top, 0) var(--clear-right, 0) var(--clear-bottom, 0) var(--clear-left, 0);
+  background: radial-gradient(circle at 50% 42%, #22344400, #0008), var(--ink);
+  color: var(--paper);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .28s, visibility .28s;
+}
+.loader.on { opacity: 1; visibility: visible; transition: none; }
+#grid67 { z-index: 100; }
+#grid67.on { pointer-events: auto; }
+.loader-body { display: grid; justify-items: center; gap: 1.5rem; max-width: 92%; text-align: center; }
+.dial { position: relative; width: clamp(7.5rem, min(24vh, 30vw), 15rem); aspect-ratio: 1; }
+.dial svg { display: block; width: 100%; height: 100%; stroke-linecap: butt; }
+.dial circle { fill: #0c141c; stroke: #cfc8b4; stroke-width: 2.4; }
+.dial path { stroke: var(--paper); }
+.dial .minor { stroke-width: 4; stroke-dasharray: .9 5.1; stroke-dashoffset: .45; }
+.dial .major { stroke-width: 7; stroke-dasharray: 1.8 28.2; stroke-dashoffset: .9; }
+.dial .redline { stroke: var(--red); stroke-width: 4; stroke-dasharray: 0 210 30 0; }
+.dial text { font: 11px Grid, Impact, sans-serif; fill: var(--paper); stroke: none; text-anchor: middle; }
+.needle { position: absolute; inset: 0; transform: rotate(calc(-120deg + var(--revs, 0) * 210deg)); transition: transform .5s cubic-bezier(.3,.7,.3,1); }
+.creep .needle { transition: transform 9s cubic-bezier(.05,.6,.3,1); }
+.needle > i { position: absolute; inset: 0; }
+.on .needle > i { animation: idle .46s linear infinite; will-change: transform; }
+.failed .needle > i { animation: none; }
+.needle > i::before { content: ''; position: absolute; left: 47.9%; top: 11%; width: 4.2%; height: 53%; background: #f0452c; clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%); }
+.needle > i::after { content: ''; position: absolute; inset: 43.5%; border-radius: 50%; background: #cfc8b4; box-shadow: 0 0 0 .18rem #0c141c; }
+@keyframes idle { 0%, 100% { transform: rotate(-1.2deg); } 22% { transform: rotate(1.4deg); } 41% { transform: rotate(-.5deg); } 68% { transform: rotate(2deg); } 84% { transform: rotate(.2deg); } }
+.loader-text { display: grid; justify-items: center; gap: .5rem; }
+.loader-text small { font: 600 .95rem/1 Barlow, sans-serif; letter-spacing: .13em; text-transform: uppercase; color: var(--gold); }
+.loader-text b { font: normal clamp(1.7rem, 2.6vw, 3rem)/1 Grid, Impact, sans-serif; text-transform: uppercase; }
+.loader-text span { font-size: 1.1rem; min-height: 1.3em; font-variant-numeric: tabular-nums; }
+.loader-text :is(small, span):empty { display: none; }
+.loader-text button { margin-top: .6rem; padding: .7em 1.4em; background: var(--red); color: #fff; }
+#scene-loader { --clear-left: 46%; }
+#scene-loader.whole { --clear-left: 0; }
+@media (max-width: 799px) and (min-height: 480px) {
+  #scene-loader:not(.whole) { --clear-left: 0; --clear-bottom: 73vh; }
+  :is(#scene-loader:not(.whole), #box .loader) .loader-body { grid-template-columns: auto auto; align-items: center; gap: 1rem; }
+  :is(#scene-loader:not(.whole), #box .loader) .loader-text { justify-items: start; text-align: left; }
+  :is(#scene-loader:not(.whole), #box .loader) .dial { width: min(17vh, 26vw); }
+}
+@media (max-height: 479px) { .loader-body { gap: .7rem; } .dial { width: min(38vh, 24vw); } }
+@media (prefers-reduced-motion: reduce) { .on .needle > i { animation: none; } }
 #signal[data-flag="ARG"] { --flag:radial-gradient(circle,#f3bd35 10%,transparent 11%),linear-gradient(#73bcdf 33%,#fff 33% 67%,#73bcdf 67%); }
 #signal[data-flag="HUN"] { --flag:linear-gradient(#c43245 33%,#fff 33% 67%,#3c7249 67%); }
 #signal[data-flag="POR"] { --flag:radial-gradient(circle at 40% 50%,#f3bd35 12%,transparent 13%),linear-gradient(90deg,#147234 40%,#db2922 40%); }
@@ -3510,7 +3562,8 @@ html[lang=en] .switch input:checked + span::after { content: 'On'; }
 #menu:has(#sheet.box) { z-index: 1; isolation: isolate; }
 #box canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
 #box canvas:active { cursor: grabbing; }
-#box p { position: absolute; left: 70%; top: 46%; transform: translateX(-50%); margin: 0; color: var(--paper); font-size: 1.05rem; text-align: center; max-width: 24rem; pointer-events: none; }
+#box .loader { position: absolute; background: #0b0a09; }
+#box p { position: absolute; left: calc(50% + (var(--clear-left, 0px) - var(--clear-right, 0px)) / 2); top: calc(50% + (var(--clear-top, 0px) - var(--clear-bottom, 0px)) / 2); transform: translate(-50%, -50%); margin: 0; color: var(--paper); font-size: 1.05rem; text-align: center; max-width: 24rem; pointer-events: none; }
 .box-views { position: absolute; right: 2vw; bottom: 3.2vh; display: flex; gap: .3rem; }
 .box-views button { color: var(--paper); background: #14110ecc; padding: .5rem .8rem; min-height: 2.6rem; font-size: .95rem; }
 .box-views button:hover, .box-views button:focus-visible { background: #3a332b; }
@@ -3552,7 +3605,6 @@ html[lang=en] .switch input:checked + span::after { content: 'On'; }
 @media (max-width: 799px) and (min-height: 480px) {
   #menu #sheet.box { width: 90%; left: 5%; }
   #menu:has(#sheet.box)::before { width: 100%; clip-path: inset(27% 0 0); }
-  #box p { left: 50%; top: 18%; }
   .box-views { left: 3%; right: 3%; bottom: 2.5vh; flex-wrap: wrap; justify-content: center; }
   .box-views .box-bare { margin-left: 0; }
   body:not(.box-bare) .box-views { inset: 1.5vh auto auto 3%; }

@@ -1,4 +1,4 @@
-const version = "cda7fbf75df1430e", shell = ["index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","vendor/title.woff2","vendor/ui.woff2","js/EngineWorklet.js","js/ForceWorker.js","style.css?v=55","js/main.js?v=65"];
+const version = "4a0d887e29fd0323", shell = ["index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","vendor/title.woff2","vendor/ui.woff2","js/EngineWorklet.js","js/ForceWorker.js","style.css?v=55","js/main.js?v=65"];
 // Build injects version and shell. Scope the cache even when both editions
 // are installed under different paths on the same origin.
 const base = self.registration.scope;
