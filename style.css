@@ -2327,7 +2327,7 @@ kbd {
 #sheet.paused [data-act=restart] { margin-top:min(1.2vh,.8rem); }
 #sheet.paused [data-act=resume] { font-size:1.6rem; border-inline-end:1px solid transparent; }
 #sheet.paused nav > :has(> kbd) { padding-inline-end:clamp(.5rem, 1vw, .816rem); }
-#sheet.paused nav > * > kbd { flex:0 0 2.85em; }
+#sheet.paused nav > * > kbd { flex:0 0 auto; min-width:2.85em; white-space:nowrap; }
 .advance-hint { position:relative; }
 .holding .advance-hint::after {
   content:""; position:absolute; inset:auto 0 0; height:4px;
@@ -3566,4 +3566,66 @@ html[lang=en] .switch input:checked + span::after { content: 'On'; }
   body:not(.box-bare) .box-views [data-view] { display: none; }
   .box-views button { min-height: 2.4rem; padding: .3rem .55rem; font-size: .85rem; }
   .garage-actions small { display: none; }
+}
+
+/* Device settings share the scrolling settings area, including during a pause. */
+#sheet.settings .devices label { min-height: max(42px, 6.2vh); }
+.devices select { text-overflow: ellipsis; }
+.device-note {
+  margin: .52em 0;
+  color: var(--muted);
+  font-size: .94rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.devices .learn { color: var(--ink); }
+.device-axes, .device-buttons {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: .38rem;
+  margin-block: .6rem;
+}
+.devices [data-bind] {
+  position: relative;
+  flex-direction: column;
+  padding: .5em .2em;
+  gap: .16em;
+  line-height: 1.08;
+  font-size: .9rem;
+  border: 1px solid var(--rule);
+  font-variant-numeric: tabular-nums;
+}
+.devices [data-bind] small { margin: 0; }
+.devices [data-bind] b { font: 1.45rem Grid,sans-serif; }
+.devices [data-bind][aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.device-axes i { position: absolute; bottom: 0; left: 0; height: 4px; background: var(--red); }
+.device-axes [data-bind=turn]::after {
+  content: ''; position: absolute; bottom: 0; left: 50%; height: 7px; border-left: 1px solid;
+}
+#sheet.settings .tabs button { min-width: 0; flex: 1 1 auto; }
+@media (max-width: 600px), (max-height: 479px) {
+  #sheet.settings .tabs { gap: .16rem; }
+  #sheet.settings .tabs button { font-size: clamp(11px,3.2vw,1.05rem); padding-inline: .12em; }
+  .devices [data-bind] { font-size: .79rem; }
+}
+
+.key-editor { border-bottom: 1px solid var(--rule); padding: .6rem 0; }
+.key-help { color: var(--muted); line-height: 1.2; margin-bottom: .6rem; font-size: .94rem; }
+.key-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .32rem; }
+.key-grid button, .key-reset button {
+  min-height: 2.45rem;
+  padding: .4em .5em;
+  gap: .25em;
+  font-size: .9rem;
+  line-height: 1.08;
+  border: 1px solid var(--rule);
+}
+.key-grid button { justify-content: space-between; text-align: left; }
+.key-grid button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.key-grid kbd { flex: none; white-space: nowrap; }
+.key-reset { display: flex; align-items: center; gap: .45rem; margin-top: .55rem; font-size: .94rem; }
+.key-reset span { margin-right: auto; }
+.key-reset button { min-width: 4.5rem; }
+@media (max-width: 999px), (max-height: 479px) {
+  .key-grid button { flex-direction: column; justify-content: center; text-align: center; font-size: .82rem; }
 }
